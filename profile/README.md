@@ -21,7 +21,6 @@ Cornerfloor is a desktop app that puts them all in one window. Each desk is a re
 - **Runs a team.** The boss is an agent too. It gives desks work, waits for them and reads their replies.
 - **Keeps track.** A shared task board shows what is to do, in progress, blocked and done.
 - **Keeps desks out of each other's way.** A desk can work on its own git branch, and you can see its changes before you merge them.
-- **Listens.** Dictate a message instead of typing it. Speech is turned into text on your own computer.
 
 It works with Claude Code, Codex and Antigravity. OpenCode support is experimental.
 
