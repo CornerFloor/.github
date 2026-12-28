@@ -40,7 +40,7 @@ Offices come in 13 looks, from a plain floor to an arcade, a palace, a meadow an
 
 ## Where things stand
 
-Cornerfloor is in private testing on Windows. There is no public download yet, and the source code is private.
+Cornerfloor runs on Windows — **[download the latest release](https://github.com/CornerFloor/cornerfloor/releases/latest)** to get started. The source code is private, and macOS builds are still in testing.
 
 It runs on your own computer and uses the agent tools and accounts you already have. There is no Cornerfloor account.
 
